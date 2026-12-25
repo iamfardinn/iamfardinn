@@ -1,8 +1,8 @@
-<!-- Banner: assets/banner.webp is the animation, assets/banner-still.png is shown to people who turn motion off. -->
+<!-- Banner: assets/banner-scene.webp is the animation, assets/banner-scene-still.png is shown to people who turn motion off. -->
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.png" />
-    <img src="assets/banner.webp" width="100%" alt="Black and white anime scene of a swordswoman holding out a katana." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-scene-still.png" />
+    <img src="assets/banner-scene.webp" width="100%" alt="Black and white anime scene of a swordswoman holding out a katana." />
   </picture>
 </p>
 
