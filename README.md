@@ -2,7 +2,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.png" />
-    <img src="assets/banner.webp" width="100%" alt="Fahim Abrar, software developer. Black and white anime scene of a swordswoman holding out a katana." />
+    <img src="assets/banner.webp" width="100%" alt="Black and white anime scene of a swordswoman holding out a katana." />
   </picture>
 </p>
 
@@ -28,7 +28,7 @@ Most of my work is in TypeScript, React and Node.js. I enjoy crafting modern use
 
 <img src="assets/panels/tea.png" align="right" width="30%" hspace="16" alt="Manga panel of a steaming cup of tea" />
 
-<a href="https://github.com/iamfardinn/Tong"><img src="assets/badges/tong.svg" alt="Tong" height="32" /></a><br />
+<a href="https://github.com/iamfardinn/Tong"><img src="assets/badges/tong.svg" alt="Tong" height="32" /></a> <a href="https://tong-dun.vercel.app"><img src="assets/badges/live-demo.svg" alt="Try the Tong live demo" height="32" /></a><br />
 Bangla and English chat app for students in Bangladesh, with class groups, study tools and an AI tutor.
 
 <a href="https://github.com/iamfardinn/MCT_Business_Management"><img src="assets/badges/mct.svg" alt="MCT Business Management" height="32" /></a><br />
@@ -47,17 +47,6 @@ Mobile app that reads ESP32 air-quality sensors over Bluetooth and detects local
 Collaborative Pomodoro desktop widget that keeps focus sessions in sync across devices.
 
 <br clear="both" />
-
-<p align="center">
-  <a href="https://github.com/iamfardinn/Tong"><img src="assets/screens/tong.png" width="100%" alt="Tong: a class group chat with a quiz question and Study Mode" /></a>
-</p>
-<p align="center">
-  <a href="https://tong-dun.vercel.app"><img src="assets/badges/live-demo.svg" alt="Try the Tong live demo" height="32" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/iamfardinn/CoalnCoffee_Redesign"><img src="assets/screens/coal-and-coffee.png" width="49%" alt="Coal &amp; Coffee: the guest ordering site" /></a>
-  <a href="https://github.com/iamfardinn/DeepWork_Frontend"><img src="assets/screens/deepwork.png" width="49%" alt="DeepWork: the focus timer widget" /></a>
-</p>
 
 <h3 align="center">More projects</h3>
 
