@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171" height="32" viewBox="0 0 171 32" role="img" aria-label="Repositories: 61">
+  <rect x=".5" y=".5" width="170" height="31" rx="2" fill="#000" stroke="#484f58"/>
+  <g fill="#fff" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">
+    <text x="14" y="20.5" textLength="109">REPOSITORIES</text>
+    <text x="139" y="20.5" textLength="18">61</text>
+  </g>
+</svg>
