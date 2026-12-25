@@ -1,6 +1,9 @@
-<!-- To change the banner, replace assets/banner.png (about 1692 x 560). -->
+<!-- Banner: assets/banner.webp is the animation, assets/banner-still.png is shown to people who turn motion off. -->
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Fahim Abrar, software developer" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.png" />
+    <img src="assets/banner.webp" width="100%" alt="Fahim Abrar, software developer. Black and white anime scene of a swordswoman holding out a katana." />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,9 +12,9 @@
   <img src="assets/stats/contributions.svg" alt="Contributions in the past year" height="32" />
 </p>
 
-<h2 align="center">About me</h2>
+<h3 align="center"><img src="assets/headings/about.png" width="100%" alt="About me" /></h3>
 
-<img src="assets/art-computer.png" align="left" width="27%" hspace="16" alt="Ink illustration of a computer" />
+<img src="assets/panels/computer.png" align="left" width="30%" hspace="16" alt="Manga panel of a computer" />
 
 ### Hey there! I'm Fahim Abrar
 
@@ -21,9 +24,9 @@ Most of my work is in TypeScript, React and Node.js. I enjoy crafting modern use
 
 <br clear="both" />
 
-<h2 align="center">Top projects</h2>
+<h3 align="center"><img src="assets/headings/projects.png" width="100%" alt="Top projects" /></h3>
 
-<img src="assets/art-tea.png" align="right" width="25%" hspace="16" alt="Ink illustration of a steaming cup of tea" />
+<img src="assets/panels/tea.png" align="right" width="30%" hspace="16" alt="Manga panel of a steaming cup of tea" />
 
 <a href="https://github.com/iamfardinn/Tong"><img src="assets/badges/tong.svg" alt="Tong" height="32" /></a><br />
 Bangla and English chat app for students in Bangladesh, with class groups, study tools and an AI tutor.
@@ -66,7 +69,7 @@ Collaborative Pomodoro desktop widget that keeps focus sessions in sync across d
   <a href="https://github.com/iamfardinn/player-management-system"><img src="assets/badges/player-management.svg" alt="Player Management" height="32" /></a>
 </p>
 
-<h2 align="center">Technologies</h2>
+<h3 align="center"><img src="assets/headings/tech.png" width="100%" alt="Technologies" /></h3>
 
 <p align="center">
   <img src="assets/badges/tech-typescript.svg" alt="TypeScript" height="32" />
@@ -87,7 +90,7 @@ Collaborative Pomodoro desktop widget that keeps focus sessions in sync across d
   <img src="assets/badges/tech-git.svg" alt="Git" height="32" />
 </p>
 
-<h2 align="center">Connect</h2>
+<h3 align="center"><img src="assets/headings/connect.png" width="100%" alt="Connect" /></h3>
 
 <p align="center">
   <a href="https://github.com/iamfardinn"><img src="assets/badges/github.svg" alt="GitHub" height="32" /></a>
@@ -95,7 +98,7 @@ Collaborative Pomodoro desktop widget that keeps focus sessions in sync across d
   <a href="https://fahimabrar.netlify.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio" height="32" /></a>
 </p>
 
-<h2 align="center">Contributions</h2>
+<h3 align="center"><img src="assets/headings/contributions.png" width="100%" alt="Contributions" /></h3>
 
 <p align="center">
   <img src="assets/stats/graph.svg" width="100%" alt="Contributions per day over the last 30 days" />

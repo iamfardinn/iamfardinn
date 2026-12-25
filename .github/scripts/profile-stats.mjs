@@ -73,11 +73,12 @@ function graph(days) {
     .map((d, i) => (d.contributionCount ? `<circle cx="${x(i)}" cy="${y(d.contributionCount)}" r="4"/>` : ''))
     .join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${total} contributions in the last ${days.length} days">
-  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="6" fill="#000" stroke="#484f58"/>
+  <defs><pattern id="tone" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.4" fill="#fff"/></pattern></defs>
+  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="2" fill="#000" stroke="#484f58"/>
   <g ${FONT} font-size="12" fill="#9da7b3">
   <text x="${left}" y="32" fill="#fff" font-size="14" font-weight="700">Contributions per day, last ${days.length} days</text>
 ${grid}  </g>
-  <path d="${line}L${x(last)} ${y(0)}L${x(0)} ${y(0)}Z" fill="#fff" fill-opacity=".12"/>
+  <path d="${line}L${x(last)} ${y(0)}L${x(0)} ${y(0)}Z" fill="url(#tone)" fill-opacity=".7"/>
   <path d="${line}" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
   <g fill="#fff" stroke="#000" stroke-width="2">${dots}</g>
 </svg>
