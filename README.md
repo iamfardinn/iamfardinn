@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" width="100%" alt="Fahim Abrar, software developer" />
 </p>
 
-I build web, desktop and mobile applications, from restaurant ordering and business management to healthcare and air-quality monitoring. Most of my work is in TypeScript, React and Node.js.
+I build web, desktop and mobile applications, from restaurant ordering and business management to student chat and air-quality monitoring. Most of my work is in TypeScript, React and Node.js.
 
 **[Portfolio](https://fahimabrar.netlify.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/fahim-abrar-a201691b3/)** &nbsp;·&nbsp; **[All repositories](https://github.com/iamfardinn?tab=repositories)**
 
@@ -11,22 +11,22 @@ I build web, desktop and mobile applications, from restaurant ordering and busin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/iamfardinn/MCT_Business_Management">MCT Business Management</a></strong><br />Offline-first desktop app for distribution sales, broadband billing and daily cashbook operations.</p>
-      <p><sub>TypeScript · React · Node.js · PostgreSQL · Electron</sub></p>
+      <p><strong><a href="https://github.com/iamfardinn/Tong">Tong</a></strong><br />Bangla and English chat app for students in Bangladesh, with class groups, study tools and an AI tutor.</p>
+      <p><sub>TypeScript</sub><br /><a href="https://tong-dun.vercel.app">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/iamfardinn/CoalnCoffee_Redesign">Coal n Coffee</a></strong><br />QR table ordering for cafés and restaurants, with live kitchen ETAs, staff display panels and order tracking.</p>
-      <p><sub>TypeScript · Next.js · Prisma · Redis · Tailwind CSS</sub></p>
+      <p><strong><a href="https://github.com/iamfardinn/MCT_Business_Management">MCT Business Management</a></strong><br />Offline-first desktop app for distribution sales, broadband billing and daily cashbook operations.</p>
+      <p><sub>TypeScript · React · Node.js · PostgreSQL · Electron</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/iamfardinn/MediMind-AI">MediMind AI</a></strong><br />Healthcare dashboard with AI medical chat, symptom analysis, and doctor appointments with online payments.</p>
-      <p><sub>TypeScript · React · Express · PostgreSQL · Stripe</sub><br /><a href="https://medimindai1.netlify.app/">Live demo</a></p>
+      <p><strong><a href="https://github.com/iamfardinn/CoalnCoffee_Redesign">Coal n Coffee</a></strong><br />QR table ordering for cafés and restaurants, with live kitchen ETAs, staff display panels and order tracking.</p>
+      <p><sub>TypeScript · Next.js · Prisma · Redis · Tailwind CSS</sub></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/iamfardinn/Tong">Tong</a></strong><br />Bangla and English chat app for students in Bangladesh, with class groups, study tools and an AI tutor.</p>
-      <p><sub>TypeScript</sub><br /><a href="https://tong-dun.vercel.app">Live demo</a></p>
+      <p><strong><a href="https://github.com/iamfardinn/Anideen">AniDeen</a></strong><br />Anime and manga browser with seasonal charts, airing schedules and a personal list, using AniList data.</p>
+      <p><sub>TypeScript · Next.js · React · Tailwind CSS · Zustand</sub></p>
     </td>
   </tr>
   <tr>
